@@ -1,6 +1,6 @@
 import { CateringProduct, RetailProduct } from '../../types/product';
 import { displayCurrency } from '../../utilities/currency';
-import { OptimizedImage } from './OptimizedImage';
+import { ProductImage } from './ProductImage';
 
 interface CateringProps {
   product: CateringProduct;
@@ -16,19 +16,11 @@ export function ProductPricingListItem({
   product,
   type,
 }: CateringProps | RetailProps) {
-  const { description, image, priceCatering, subtitle, title, weight } =
-    product;
+  const { description, priceCatering, subtitle, title, weight } = product;
 
   return (
     <li className="mx-4 my-8 max-w-[18rem] text-center sm:mx-6">
-      <OptimizedImage
-        alt={`Photograph of a bag of ${title} craft popcorn`}
-        aspectRatioCss="600 / 771"
-        className="mx-auto"
-        sizes="(min-width: 300px) 300px, 95vw"
-        src={image}
-        widthCss="min(95vw,15rem)"
-      />
+      <ProductImage product={product} />
       <h3 className="mt-6 text-3xl font-semibold">{title}</h3>
       <p className="mt-2 text-xs uppercase">{`${weight} ${subtitle}`}</p>
       <p className="my-6">
