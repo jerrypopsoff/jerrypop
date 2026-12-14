@@ -6,6 +6,7 @@ export interface Product {
   description: string;
   ingredients: string[];
   image: StaticImageData;
+  imageAlt?: string;
   priceCatering: number | NumberRange;
   subtitle: string;
   title: string;

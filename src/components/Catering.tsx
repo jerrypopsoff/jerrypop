@@ -44,10 +44,6 @@ export function Catering() {
         <DefinitionList>
           <DescriptionTerm>Minimum order</DescriptionTerm>
           <DescriptionDetails>20 bags per flavor.</DescriptionDetails>
-          <DescriptionTerm>Pickup location</DescriptionTerm>
-          <DescriptionDetails>
-            343 Bartlett Street, San Francisco, CA 94110.
-          </DescriptionDetails>
           <DescriptionTerm>Lead time</DescriptionTerm>
           <DescriptionDetails>
             Typically less than two weeks from order date to fulfillment date.
@@ -68,7 +64,7 @@ export function Catering() {
             <Link className="underline" href="/products">
               Products
             </Link>{' '}
-            for product photographs, ingredients, and allergens.
+            for ingredients and allergens.
           </DescriptionDetails>
         </DefinitionList>
         <Heading2>Pricing</Heading2>

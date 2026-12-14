@@ -1,13 +1,13 @@
-import HabaneroRanchPhotograph from '../images/product-habanero-ranch.png';
+import HabaneroRanchImage from '../images/product-habanero-ranch.webp';
 import PbjPhotograph from '../images/product-pbj.png';
 import ChiopotleCheddarPhotograph from '../images/product-chipotle-cheddar.png';
 import ChocolateHazelnutEspressoPhotograph from '../images/product-chocolate-hazelnut-espresso.png';
-import MalaLimePhotograph from '../images/product-mala-lime.png';
-import GoatCheeseChivePhotograph from '../images/product-goat-cheese-chive.png';
-import RequestAFlavorPhotograph from '../images/product-request-a-flavor.png';
-import RosemaryLemonPepperPhotograph from '../images/product-rosemary-lemon-pepper.png';
+import MalaLimeImage from '../images/product-mala-lime.webp';
+import GoatCheeseChiveImage from '../images/product-goat-cheese-chive.webp';
+import RequestAFlavorImage from '../images/product-request-a-flavor.webp';
+import RosemaryLemonPepperImage from '../images/product-rosemary-lemon-pepper.webp';
 import SichuanNoochPhotograph from '../images/product-sichuan-nooch.png';
-import FurikakeDashiPhotograph from '../images/product-furikake-dashi.png';
+import FurikakeDashiImage from '../images/product-furikake-dashi.webp';
 import { RetailProduct, Product, CateringProduct } from '../types/product';
 import { INSTAGRAM_PROFILE_URL } from './url';
 
@@ -15,7 +15,7 @@ export const HABANERO_RANCH: RetailProduct = {
   allergens: ['MILK'],
   description:
     'Hulless and crisp popcorn coated in creamy, zesty ranch seasoning with a habanero kick.',
-  image: HabaneroRanchPhotograph,
+  image: HabaneroRanchImage,
   ingredients: [
     'NON-GMO POPCORN',
     'CANOLA OIL',
@@ -89,7 +89,7 @@ export const GOAT_CHEESE_CHIVE: RetailProduct = {
   allergens: ['MILK'],
   description:
     'Creamy, tangy goat milk popcorn with abundant chives for a delicate, herbal finish.',
-  image: GoatCheeseChivePhotograph,
+  image: GoatCheeseChiveImage,
   ingredients: [
     'NON-GMO POPCORN',
     'NON-GMO SUNFLOWER OIL',
@@ -113,7 +113,7 @@ export const FURIKAKE_DASHI: RetailProduct = {
   allergens: ['SESAME', 'TUNA'],
   description:
     'A tastefully savory umami bomb featuring nori furikake, smoked bonito tuna, and shichimi togarashi.',
-  image: FurikakeDashiPhotograph,
+  image: FurikakeDashiImage,
   ingredients: [
     'NON-GMO POPCORN',
     'NON-GMO SUNFLOWER OIL',
@@ -136,7 +136,7 @@ export const ROSEMARY_LEMON_PEPPER: RetailProduct = {
   allergens: [],
   description:
     'Herbaceous and citrus-forward popcorn balanced with freshly ground black pepper.',
-  image: RosemaryLemonPepperPhotograph,
+  image: RosemaryLemonPepperImage,
   ingredients: [
     'NON-GMO POPCORN',
     'NON-GMO SUNFLOWER OIL',
@@ -182,7 +182,7 @@ export const MALA_LIME: RetailProduct = {
   allergens: [],
   description:
     'Taking inspiration from San Francisco’s incredible landscape of Sichuan cuisine and Mexican chili-lime seasoning, this popcorn blasts your senses with fiery Sichuan chili pepper, numbing Sichuan peppercorn, and tangy lime.',
-  image: MalaLimePhotograph,
+  image: MalaLimeImage,
   ingredients: [
     'NON-GMO POPCORN',
     'NON-GMO SUNFLOWER OIL',
@@ -206,7 +206,7 @@ export const ITALIAN_SAUSAGE: CateringProduct = {
   allergens: [],
   description:
     'The finest herbs and spices available capture the delicious flavors of my Sicilian grandmother’s signature Italian sausage pasta.',
-  image: MalaLimePhotograph,
+  image: MalaLimeImage,
   ingredients: [
     'NON-GMO POPCORN',
     'CANOLA OIL',
@@ -256,7 +256,8 @@ export const SICHUAN_NOOCH: CateringProduct = {
 export const REQUEST_A_FLAVOR: CateringProduct = {
   allergens: [],
   description: `Request one or more flavors. See <a href="${INSTAGRAM_PROFILE_URL}" rel="noreferrer" target="_blank" style="text-decoration:underline;">@craftpopcorn</a> for inspiration. Price and net weight may vary. Available in unmarked packaging or custom packaging with additional cost and lead time.`,
-  image: RequestAFlavorPhotograph,
+  image: RequestAFlavorImage,
+  imageAlt: 'Sample kraft bag stamped with Jerrypop and Maple Bacon Cheddar',
   ingredients: [],
   priceCatering: { max: 12, min: 7 },
   subtitle: 'Craft Popcorn',

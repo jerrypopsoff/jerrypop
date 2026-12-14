@@ -73,7 +73,7 @@ export function Retail() {
             <Link className="underline" href="/products">
               Products
             </Link>{' '}
-            for product photographs, ingredients, and allergens.
+            for ingredients and allergens.
           </DescriptionDetails>
         </DefinitionList>
         <Heading2>Pricing</Heading2>
